@@ -3,7 +3,7 @@
 🎓 B.Sc. Computer Science graduate from Afeka Tel Aviv Academic College of Engineering (86.24 GPA).
 💻 Passionate about Full-Stack Development, AI architectures, and Mobile (Android) Engineering.
 🏆 2nd Place Winner at the Qualcomm Hackathon for Young Engineers.
-🚀 Currently building an AI-Powered RAG Exam Grading System.
+🚀 Built an AI-Powered RAG Exam Grading System.
 
 ---
 
